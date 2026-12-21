@@ -465,7 +465,7 @@ body::before {
 
     .title {
         position: absolute;
-        top: 56%;
+        top: 52%;
         left: 50%;
         transform: translate(-50%, -50%);
         width: auto;
@@ -479,7 +479,7 @@ body::before {
 
     .countdown {
         position: absolute;
-        top: 62%;
+        top: 58%;
         left: 50%;
         transform: translate(-50%, -50%);
         width: auto;

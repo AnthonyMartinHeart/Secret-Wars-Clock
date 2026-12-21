@@ -1,4 +1,4 @@
-# Doomsday Clock — YouTube AutoStream
+# Secret Wars Clock — YouTube AutoStream
 
 Secret Wars Clock es una página de cuenta regresiva adaptable para escritorio y móvil,
 con fondo gráfico, reloj animado y transmisión automática opcional mediante Docker.
